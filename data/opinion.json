@@ -1,0 +1,36 @@
+[
+ {
+  "id": "o001",
+  "aspirantes": "",
+  "autor": "Otto Granados",
+  "fecha": "2026-03-27",
+  "foto_autor": "0c92d5b09cdad4bc0af28bd1524ecf67",
+  "fuente_url": "https://www.binoticias.com/opinion/de-que-van-las-elecciones-en-2027",
+  "medio": "Bi Noticias",
+  "resumen": "A partir de la encuesta Acenta-Radiogrupo, ve una contienda por la gubernatura centrada en PAN y Morena, con el PAN adelante por dos dígitos. Pide que las campañas se concentren en propuestas sobre empleo, alimentación, educación, salud y seguridad, y no en ideología o espectáculo.",
+  "tipo": "Columna",
+  "titulo": "¿De qué van las elecciones en 2027?"
+ },
+ {
+  "id": "o002",
+  "aspirantes": "Antonio Martín del Campo",
+  "autor": "Columna «Aquí en el Congreso»",
+  "fecha": "2026-11-12",
+  "fuente_url": "https://mexico.quadratin.com.mx/aqui-en-el-congreso-139/",
+  "medio": "Quadratín México",
+  "resumen": "Sostiene que Martín del Campo se mantiene como la carta del PAN y prevé que el partido anuncie a fines de noviembre sus coordinaciones estatales, que se convertirían en candidaturas.",
+  "tipo": "Columna",
+  "titulo": "Aquí en el Congreso: Martín del Campo, la carta del PAN"
+ },
+ {
+  "id": "o003",
+  "aspirantes": "Antonio Martín del Campo;Leonardo Montañez Castro",
+  "autor": "Columna «La purísima grilla»",
+  "fecha": "2026-11",
+  "fuente_url": "https://www.lja.mx/2026/11/reves-a-la-americana-la-purisima-grilla/",
+  "medio": "La Jornada Aguascalientes",
+  "resumen": "Cita una medición de la interna del PAN con Martín del Campo en 35% y Montañez en 34%, una diferencia dentro de cualquier margen de error.",
+  "tipo": "Columna",
+  "titulo": "Revés a la americana (La purísima grilla)"
+ }
+]

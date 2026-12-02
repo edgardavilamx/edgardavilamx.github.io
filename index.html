@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inteligencia Electoral Aguascalientes 2027 · Bi Noticias</title>
+<meta name="description" content="Resultados oficiales por municipio y distrito, aspirantes, propuestas, encuestas y noticias del proceso electoral 2026-2027 en Aguascalientes.">
+<link rel="icon" href="assets/e965b9ec5b614946c6399ec86f6acf87.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/tablero.css">
+</head>
+<body>
+<main class="pagina">
+<div class="bi">
+  <header class="bi-head" id="cabecera">
+    <div class="bi-lockup">
+      <img src="assets/e965b9ec5b614946c6399ec86f6acf87.png" alt="Bi Noticias">
+      <span class="bi-lockup-sep" aria-hidden="true"></span>
+      <div>
+        <h1><span class="bi-kicker">Inteligencia Electoral</span> Aguascalientes 2027</h1>
+        <p>Resultados oficiales por municipio y distrito, aspirantes, encuestas y seguimiento del proceso. Corte de datos: 2 dic 2026.</p>
+      </div>
+    </div>
+  </header>
+
+  <p class="bi-take" id="resumen-frase">En los ayuntamientos de 2024, PAN y aliados ganaron <b data-draw="t_pan">—</b> de los 11 municipios y Morena <b data-draw="t_mor">—</b>. En la última gubernatura (2022), Va por Aguascalientes obtuvo <b data-draw="t_gob">—</b> de los votos, <b data-draw="t_mar">—</b> puntos sobre Morena.</p>
+
+  <nav class="bi-tabs" role="tablist" id="pestanas">
+    <button class="bi-tab" role="tab" data-tab="panorama" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoy</button>
+    <button class="bi-tab" role="tab" data-tab="encuestas" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Encuestas</button>
+    <button class="bi-tab" role="tab" data-tab="envivo" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>Noticias</button>
+    <button class="bi-tab" role="tab" data-tab="opinion" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>Opinión</button>
+    <button class="bi-tab" role="tab" data-tab="proceso" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Proceso 2027</button>
+    <button class="bi-tab" role="tab" data-tab="aspirantes" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c1-3.5 3.8-5.5 7-5.5s6 2 7 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.3 1.6 5 4"/></svg>Aspirantes</button>
+    <button class="bi-tab" role="tab" data-tab="propuestas" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg>Propuestas</button>
+    <button class="bi-tab" role="tab" data-tab="mapa" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Mapa municipal</button>
+    <button class="bi-tab" role="tab" data-tab="distritos" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Distritos</button>
+    <button class="bi-tab" role="tab" data-tab="historico" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Histórico</button>
+    <button class="bi-tab" role="tab" data-tab="transparencia" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5"/><path d="M14 3l5 5h-5z"/><circle cx="16.5" cy="16.5" r="3"/><path d="M19 19l2.5 2.5"/></svg>Transparencia</button>
+    <button class="bi-tab" role="tab" data-tab="metodologia" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Metodología</button>
+    <button class="bi-tab" role="tab" data-tab="red" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><circle cx="12" cy="12" r="1.5"/><path d="M7.4 11.3l9.2-5.2M7.4 12.7l9.2 5.2"/></svg>Red</button>
+  </nav>
+
+  <!-- PANORAMA -->
+  <section id="panorama" data-panel="panorama">
+    <div class="bi-card bi-hoy" id="hoy-lider">
+      <div class="lab">¿Quién va adelante hoy en la carrera por la gubernatura?</div>
+      <div data-draw="hoy_lider">—</div>
+      <button class="bi-btn" type="button" data-goto="encuestas">Ver el análisis de encuestas</button>
+    </div>
+    <div class="bi-card bi-boleta" id="mi-boleta" style="margin-top:var(--cds-gap-lg)">
+      <div class="bi-row">
+        <h3 style="margin:0">Mi boleta</h3>
+        <label class="bi-muted" for="sel-boleta">Vivo en</label>
+        <select class="dash-select" id="sel-boleta" aria-label="Municipio"><option>Aguascalientes</option><option>Asientos</option><option>Calvillo</option><option>Cosío</option><option>El Llano</option><option>Jesús María</option><option>Pabellón de Arteaga</option><option>Rincón de Romos</option><option>San Francisco de los Romo</option><option>San José de Gracia</option><option>Tepezalá</option></select>
+      </div>
+      <div class="bi-two">
+        <div>
+          <h4>Qué vas a votar el 6 de junio de 2027</h4>
+          <ul data-draw="boleta_cargos"></ul>
+          <p class="bi-muted">Las candidaturas a la gubernatura, al ayuntamiento y a las diputaciones aparecerán aquí cuando el IEE las registre.</p>
+        </div>
+        <div>
+          <h4>Cómo votó tu municipio</h4>
+          <ul data-draw="boleta_voto"></ul>
+          <h4>Fechas que te tocan</h4>
+          <ul data-draw="boleta_fechas"></ul>
+        </div>
+      </div>
+      <p class="bi-muted">Por ahora la consulta es por municipio. La búsqueda por sección electoral llegará cuando el INE entregue la cartografía; mientras tanto, tu distrito local aparece en tu credencial para votar.</p>
+    </div>
+    <div class="bi-two" style="margin-top:var(--cds-gap-lg)">
+      <div class="bi-card" id="hoy-noticias">
+        <h3>Lo último del proceso</h3>
+        <div class="nw-hoy" data-draw="news_hoy"></div>
+        <button class="bi-btn" type="button" data-goto="envivo">Todas las noticias</button>
+      </div>
+      <div class="bi-card" id="hoy-claves">
+        <h3>La elección pasada en 5 datos</h3>
+        <div data-draw="claves"></div>
+        <p class="bi-muted">Calculado con los cómputos oficiales del IEE (gubernatura 2022 y ayuntamientos 2024). Detalle en las pestañas Mapa municipal e Histórico.</p>
+      </div>
+    </div>
+    <h2 id="hoy-pasada">Resultados de referencia</h2>
+    <div class="bi-grid">
+      <div class="bi-card bi-kpi" id="kpi-gob22"><div class="lab">Gubernatura 2022 · ganadora</div><div class="num" data-draw="k_gob"></div><div class="sub">Va por Aguascalientes (PAN-PRI-PRD) · cómputos distritales IEE</div></div>
+      <div class="bi-card bi-kpi" id="kpi-margen"><div class="lab">Ventaja 2022 sobre Morena</div><div class="num" data-draw="k_mar"></div><div class="sub">puntos porcentuales</div></div>
+      <div class="bi-card bi-kpi" id="kpi-votos24"><div class="lab">Votos emitidos · ayuntamientos 2024</div><div class="num" data-draw="k_vot"></div><div class="sub">suma de los 11 cómputos municipales</div></div>
+      <div class="bi-card bi-kpi" id="kpi-munis"><div class="lab">Municipios ganados en 2024</div><div class="num" data-draw="k_mun"></div><div class="sub" data-draw="k_mun_sub">—</div></div>
+    </div>
+    <div class="bi-two" style="margin-top:var(--cds-gap-lg)">
+      <div class="bi-card" id="panorama-gob22">
+        <h3>Gubernatura 2022 · resultado estatal</h3>
+        <div class="bi-chart" data-draw="ch_gob22"></div>
+        <p class="bi-muted">Votos por candidatura sobre la votación total (incluye nulos y no registrados). Fuente: <a href="https://www.ieeags.mx/resultados-electorales/">IEE Aguascalientes, cómputos 2021-2022</a>.</p>
+      </div>
+      <div class="bi-card" id="panorama-bloques">
+        <h3>Ayuntamientos 2024 · votos por bloque en el estado</h3>
+        <div class="bi-chart" data-draw="ch_ayu24"></div>
+        <p class="bi-muted">Suma de los 11 municipios. Fuente: <a href="https://www.ieeags.mx/resultados-electorales/2023-2024/">IEE Aguascalientes, cómputos 2023-2024</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RED -->
+  <section id="red" data-panel="red" hidden>
+    <div class="bi-row" id="red-paleta">
+      <span class="bi-muted">Paleta</span>
+      <button class="bi-del" type="button" data-gpal="radiogrupo" aria-pressed="true">Radiogrupo</button>
+      <button class="bi-del" type="button" data-gpal="verde" aria-pressed="false">Verde Bi</button>
+      <button class="bi-del" type="button" data-gpal="gris" aria-pressed="false">Gris</button>
+    </div>
+    <div class="bi-row" id="red-tipos">
+      <span class="bi-muted">Relaciones</span>
+      <button class="bi-del" type="button" data-rtipo="partido" aria-pressed="true">Partido actual</button>
+      <button class="bi-del" type="button" data-rtipo="militancia" aria-pressed="true">Militancia anterior</button>
+      <button class="bi-del" type="button" data-rtipo="cargo" aria-pressed="true">Cargos</button>
+      <button class="bi-del" type="button" data-rtipo="origen" aria-pressed="true">Origen y familia</button>
+      <button class="bi-del" type="button" data-rtipo="formacion" aria-pressed="true">Estudios y trabajo</button>
+      <button class="bi-del" type="button" data-rtipo="intereses" aria-pressed="true">Empresas y apoyos</button>
+      <button class="bi-del" type="button" data-rtipo="controversia" aria-pressed="true">Controversias</button>
+      <button class="bi-del" type="button" data-rtipo="dinero" aria-pressed="true">Contratos y dinero</button>
+      <button class="bi-del" type="button" data-rtipo="equipo" aria-pressed="true">Equipo y operadores</button>
+      <button class="bi-del" type="button" data-rtipo="familiar" aria-pressed="true">Familiares con cargo público</button>
+      <button class="bi-del" type="button" data-rtipo="noticia" aria-pressed="false">Cobertura en medios</button>
+      <button class="bi-del" type="button" data-rtipo="encuesta" aria-pressed="false">Mediciones</button>
+    </div>
+    <div class="bi-card" id="red-lista">
+      <h3>¿Qué conecta a dos perfiles?</h3>
+      <div class="bi-row">
+        <select class="dash-select" aria-label="Perfil" data-draw="red_sel_a"></select>
+        <span class="bi-muted">con</span>
+        <select class="dash-select" aria-label="Comparar con" data-draw="red_sel_b"></select>
+      </div>
+      <ul class="bi-conex" data-draw="red_lista"></ul>
+      <p class="bi-muted">La misma red en forma de lista, pensada para leerse en el teléfono. Elige un perfil para ver todas sus conexiones, o dos para ver qué tienen en común. No incluye cobertura en medios ni mediciones.</p>
+    </div>
+    <div class="bi-card" id="red-grafo">
+      <h3>Red de relaciones del proceso 2027</h3>
+      <div class="bi-chart" data-draw="grafo"></div>
+      <p class="bi-muted">Cada punto es un aspirante, un partido, un lugar, una institución o un tema. Las líneas salen de dos fuentes: lo que el tablero sabe de cada perfil (partido, militancia anterior, cargos, origen, estudios, intereses declarados y controversias) y las relaciones que la redacción documenta abajo, cada una con su documento. Una línea indica una coincidencia verificable, no una relación personal ni una irregularidad. La cobertura en medios y las mediciones de casas encuestadoras empiezan apagadas porque no son relaciones: muestran quién publicó sobre quién. Pasa el cursor sobre un punto para ver por qué se conecta; toca para fijar el resaltado; prende o apaga tipos con los botones de arriba.</p>
+    </div>
+    <h2 id="red-hallazgos-titulo">Lo que comparten</h2>
+    <p class="bi-muted">Lugares, instituciones, partidos y temas que conectan a dos o más aspirantes, primero los que cruzan partidos. Son coincidencias, no acusaciones: sirven para hacer preguntas. Un mismo sector económico no cuenta como coincidencia cuando las empresas son distintas.</p>
+    <div class="red-puentes" id="red-hallazgos" data-draw="red_puentes"></div>
+    <h2 id="red-documentadas-titulo">Relaciones documentadas</h2>
+    <p class="bi-muted">Vínculos que la redacción registró con un documento que cualquiera puede abrir. Registradas: <b data-draw="red_docs_n">—</b>. Solo entran a la red las de evidencia A (fuente oficial primaria) o B (medio con documento o declaración directa); las de nivel C quedan en esta tabla como pendientes de verificar.</p>
+    <div class="bi-card bi-tablewrap" id="red-documentadas">
+      <table>
+        <thead><tr><th>Quién</th><th>Relación</th><th>Con quién o con qué</th><th>Qué dice el documento</th><th>Periodo</th><th>Nivel</th><th>Fuente</th></tr></thead>
+        <tbody data-draw="red_docs"></tbody>
+      </table>
+    </div>
+    <div class="bi-card" id="red-reglas">
+      <h3>Reglas de la red</h3>
+      <ul>
+        <li><b>Sin documento no hay línea.</b> Cada relación documentada lleva enlace a su fuente y nivel de evidencia.</li>
+        <li><b>Un vínculo no es una acusación.</b> Compartir escuela, municipio o sector no implica trato ni irregularidad.</li>
+        <li><b>Familiares solo con interés público.</b> Se registran familiares que ocupan o ocuparon un cargo público o recibieron contratos; nunca menores ni datos de la vida privada.</li>
+        <li><b>Mismo criterio para todos.</b> Lo que se busca de un perfil se busca de los demás, sin importar partido ni género.</li>
+        <li><b>Derecho de réplica.</b> Cualquier persona mencionada puede pedir una corrección o aportar un documento; la respuesta y el cambio quedan a la vista.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROCESO 2027 -->
+  <section id="proceso" data-panel="proceso" hidden>
+    <div class="bi-grid" id="proceso-kpis">
+      <div class="bi-card bi-kpi"><div class="lab">Días para la jornada electoral</div><div class="num" data-draw="cuenta">—</div><div class="sub">Domingo 6 de junio de 2027</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">Etapa actual</div><div class="num" style="font-size:22px" data-draw="etapa_actual">—</div><div class="sub" data-draw="etapa_sig">—</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">Cargos locales en disputa</div><div class="num" data-draw="cargos_total">—</div><div class="sub">Gubernatura, Congreso y 11 ayuntamientos</div></div>
+    </div>
+    <nav class="bi-secciones" id="proceso-secciones" aria-label="Secciones de Proceso 2027">
+      <span class="bi-muted">Ir a la sección (cada una tiene su propio enlace):</span>
+      <button class="bi-del bi-anchor" type="button" data-anchor="proceso-calendario">Calendario del proceso electoral 2026-2027</button>
+      <button class="bi-del bi-anchor" type="button" data-anchor="presupuesto-titulo">¿Cuánto cuesta la elección local de 2027?</button>
+      <button class="bi-del bi-anchor" type="button" data-anchor="financiamiento-partidos">Financiamiento por partido en 2026 (referencia)</button>
+      <button class="bi-del bi-anchor" type="button" data-anchor="todas-las-fechas">Todas las fechas</button>
+    </nav>
+    <div class="bi-two">
+      <div class="bi-card" id="proceso-calendario">
+        <h3>Calendario del proceso electoral 2026-2027</h3>
+        <div class="bi-chart" data-draw="cal_proc"></div>
+        <p class="bi-muted">Agenda aprobada por el IEE el 22 sep 2026 y micrositio del INE. La línea amarilla marca hoy.</p>
+      </div>
+      <div class="bi-card bi-tablewrap" id="proceso-cargos">
+        <h3>Qué se elige</h3>
+        <table>
+          <thead><tr><th>Cargo</th><th>Cantidad</th></tr></thead>
+          <tbody data-draw="tb_cargos"></tbody>
+        </table>
+        <p class="bi-muted">Fuente: <a href="https://ine.mx/voto-y-elecciones/elecciones-2027/aguascalientes-2027/">INE · Aguascalientes 2026-2027</a>.</p>
+      </div>
+    </div>
+    <div class="bi-card" id="proceso-partidos" style="margin:var(--cds-gap-md) 0">
+      <h3>Partidos en la boleta</h3>
+      <div class="bi-parties" data-draw="partidos_chips"></div>
+      <p class="bi-muted">Ocho partidos nacionales (dos de reciente creación) y cuatro locales acreditados ante el IEE. Fuente: <a href="https://www.lja.mx/2026/10/acredita-iee-a-partidos-politicos-para-proceso-electoral-concurrente-2026-2027/">La Jornada Aguascalientes, 1 oct 2026</a>. Cada tarjeta enlaza al sitio oficial del partido cuando existe uno verificado, a su página en Aguascalientes cuando la hay y a su ficha ante el IEE, con sus representantes en el estado.</p>
+    </div>
+    <div class="bi-note" id="proceso-discrepancias"><b>Fechas que no coinciden entre autoridades.</b> El IEE fija el inicio de campañas a diputaciones locales el 19 de abril de 2027; el INE publica el 18 de abril. Para ayuntamientos, el IEE distingue por tamaño del municipio (4 abr la capital, 19 abr los de 40 mil habitantes o más, 4 may los demás) y el INE muestra 4 de abril para todos. El IEE organiza la elección local, pero conviene confirmar las fechas con el texto del acuerdo de su Consejo General antes de publicarlas.</div>
+    <h2 id="presupuesto-titulo">¿Cuánto cuesta la elección local de 2027?</h2>
+    <div class="bi-grid" id="presupuesto-kpis">
+      <div class="bi-card bi-kpi"><div class="lab">Total proyectado</div><div class="num" style="font-size:28px" data-draw="pr_total">—</div><div class="sub">IEE más financiamiento a partidos</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">Operación del IEE</div><div class="num" style="font-size:28px" data-draw="pr_iee">—</div><div class="sub">Organizar la elección y operar el instituto</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">Partidos y candidaturas</div><div class="num" style="font-size:28px" data-draw="pr_part">—</div><div class="sub">Financiamiento público estatal</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">De eso, para campañas</div><div class="num" style="font-size:28px" data-draw="pr_camp">—</div><div class="sub">Partidos, PT e independientes</div></div>
+    </div>
+    <div class="bi-card" id="presupuesto-reparto" style="margin-top:var(--cds-gap-md)">
+      <h3>Cómo se reparte</h3>
+      <div class="bi-chart" data-draw="pr_treemap"></div>
+      <p class="bi-muted">El tamaño de cada rectángulo es proporcional a su monto. Proyecto de presupuesto 2027 aprobado por el Consejo General del IEE el 31 de agosto de 2026 (<a href="https://www.lja.mx/2026/09/aprueba-iee-proyecto-de-presupuesto-y-financiamiento-para-partidos-politicos-en-2027/">LJA</a>).</p>
+    </div>
+    <div class="bi-note" id="presupuesto-aviso" style="margin-top:var(--cds-gap-md)"><b>Todavía no es definitivo.</b> El IEE pidió 284.4 millones para operar en 2027, pero el Paquete Económico que el Gobierno del Estado envió al Congreso le asigna 274 millones, 10 millones menos (<a href="https://es-us.noticias.yahoo.com/iee-recibir%C3%ADa-10-millones-solicitado-065514656.html">nota del 11 nov 2026</a>). El Congreso decide el monto final. El reparto entre partidos para 2027 se calcula en enero de 2027; mientras tanto, abajo se muestra el de 2026. Este cálculo no incluye lo que gasta el INE en Aguascalientes por la elección federal concurrente.</div>
+    <div class="bi-card" id="financiamiento-partidos" style="margin-top:var(--cds-gap-md)">
+      <h3>Financiamiento por partido en 2026 (referencia)</h3>
+      <div class="fin-list" data-draw="pr_fin"></div>
+      <p class="bi-muted">Actividades ordinarias y específicas, 85.5 millones en total, según el acuerdo del IEE de enero de 2026 (<a href="https://binoticias.com/aguascalientes/pan-y-morena-tendran-casi-50-millones-de-pesos-de-financiamiento-en-aguascalientes">Bi Noticias: «PAN y Morena tendrán casi 50 millones de pesos de financiamiento en Aguascalientes»</a>; <a href="https://redcandidatas.ieeags.mx/media/sesiones/2026-01-15/CG-A-01/26/2._CG-A-01-26_Acuerdo_Distribuci%C3%B3n_Financiamiento_PP_2026_1.pdf">acuerdo CG-A-01/26</a>). Pasa el cursor sobre un partido para ver su monto en pesos, su porcentaje y el desglose. PAZ y Somos México se acreditaron después, en julio, y reciben su parte desde entonces. El PT no recibe financiamiento ordinario porque no alcanzó el 3% de la votación local.</p>
+    </div>
+    <h2 id="todas-las-fechas">Todas las fechas</h2>
+    <div class="bi-card bi-tablewrap" id="proceso-tabla">
+      <table>
+        <thead><tr><th>Inicio</th><th>Fin</th><th>Etapa</th><th>Actividad</th><th>Nota</th><th>Fuente</th></tr></thead>
+        <tbody data-draw="tb_proc"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section id="mapa" data-panel="mapa" hidden>
+    <div class="bi-row">
+      <label class="bi-muted" for="sel-eleccion">Elección</label>
+      <select class="dash-select" id="sel-eleccion" aria-label="Elección">
+        <option value="ayu2024">Ayuntamientos 2024</option>
+        <option value="gob2022">Gubernatura 2022</option>
+        <option value="ayu2021">Ayuntamientos 2021</option>
+        <option value="gob2016">Gubernatura 2016</option>
+      </select>
+      <div class="bi-legend" id="leyenda-bloques">
+        <span><i class="bi-dot" style="background:var(--b-pan)"></i>PAN y aliados</span>
+        <span><i class="bi-dot" style="background:var(--b-mor)"></i>Morena y aliados</span>
+        <span><i class="bi-dot" style="background:var(--b-pri)"></i>PRI y aliados</span>
+        <span><i class="bi-dot" style="background:var(--b-mc)"></i>MC</span>
+        <span><i class="bi-dot" style="background:var(--b-ind)"></i>Independiente</span>
+      </div>
+    </div>
+    <div class="bi-two">
+      <div class="bi-card" id="mapa-municipios">
+        <h3>Ganador por municipio</h3>
+        <div class="bi-chart bi-map" data-draw="tilemap"></div>
+        <p class="bi-muted">Límites municipales del <a href="https://github.com/PhantomInsights/mexico-geojson/blob/main/2022/states/Aguascalientes.json">Marco Geoestadístico INEGI 2022</a> (simplificados). La superficie no indica población: la capital concentra cerca de dos tercios de la votación. Pasa el cursor sobre un municipio para ver el color de quien ganó; tócalo para ver su detalle.</p>
+      </div>
+      <div class="bi-card" id="mapa-detalle">
+        <h3 data-draw="det_titulo">—</h3>
+        <div class="bi-chart" data-draw="det_chart"></div>
+        <p class="bi-muted" data-draw="det_fuente">—</p>
+      </div>
+    </div>
+    <h2 id="tabla-municipios-titulo">Todos los municipios</h2>
+    <div class="bi-card bi-tablewrap" id="tabla-municipios">
+      <table>
+        <thead><tr><th>Municipio</th><th>Ganador</th><th>% ganador</th><th>Segundo lugar</th><th>Margen (pts)</th><th>Votación total</th><th>Fuente</th></tr></thead>
+        <tbody data-draw="tb_mun"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- DISTRITOS -->
+  <section id="distritos" data-panel="distritos" hidden>
+    <div class="bi-row">
+      <label class="bi-muted" for="sel-distrito">Elección</label>
+      <select class="dash-select" id="sel-distrito" aria-label="Elección por distrito">
+        <option value="dip2024">Diputaciones locales 2024</option>
+        <option value="gob2022">Gubernatura 2022</option>
+      </select>
+    </div>
+    <div class="bi-card" id="distritos-grafica">
+      <h3>Reparto del voto en los 18 distritos locales</h3>
+      <div class="bi-chart" data-draw="ch_dist"></div>
+      <p class="bi-muted">Cada barra es un distrito, medida sobre el 100% de su votación (el espacio que queda al final son votos nulos y no registrados); cada tramo lleva el color del partido que encabeza el bloque. La línea punteada marca el 50%. A la derecha, quién ganó y por cuántos puntos. Pasa el cursor sobre un tramo para ver el porcentaje exacto y los votos. Los distritos 5, 6 y del 9 al 18 están en el municipio de Aguascalientes.</p>
+    </div>
+    <h2>Detalle por distrito</h2>
+    <div class="bi-card bi-tablewrap" id="tabla-distritos">
+      <table>
+        <thead><tr><th>Distrito</th><th>Municipios</th><th>Ganador</th><th>% ganador</th><th>Margen (pts)</th><th>Votación total</th><th>Fuente</th></tr></thead>
+        <tbody data-draw="tb_dist"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- HISTÓRICO -->
+  <section id="historico" data-panel="historico" hidden>
+    <div class="bi-card" id="historico-bloques">
+      <h3>Porcentaje estatal por bloque, 2016–2024</h3>
+      <div class="bi-chart" data-draw="ch_hist"></div>
+      <p class="bi-muted">Gubernaturas (2016, 2022) y ayuntamientos (2021, 2024) se muestran juntas para ver la tendencia, pero son elecciones distintas. “PAN y aliados” incluye las coaliciones encabezadas por el PAN en cada año.</p>
+    </div>
+    <h2>Municipios que cambiaron de bloque ganador entre 2021 y 2024</h2>
+    <div class="bi-card bi-tablewrap" id="tabla-cambios">
+      <table>
+        <thead><tr><th>Municipio</th><th>Ganó en 2021</th><th>Ganó en 2024</th><th>¿Cambió?</th></tr></thead>
+        <tbody data-draw="tb_cambios"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ASPIRANTES -->
+  <section id="aspirantes" data-panel="aspirantes" hidden>
+    <div id="asp-ficha" hidden>
+      <div class="bi-row">
+        <button class="bi-btn bi-volver" type="button" data-asp-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Todos los aspirantes</button>
+        <label class="bi-muted" for="sel-ficha">Ficha de</label>
+        <select class="dash-select" id="sel-ficha" aria-label="Aspirante" data-draw="sel_ficha"></select>
+        <span class="bi-muted">Cada dato lleva su fuente entre corchetes; toca el número para abrir el documento.</span>
+      </div>
+      <div class="bi-ficha" data-draw="ficha"></div>
+      <div class="bi-row" style="margin-top:var(--cds-gap-lg)"><button class="bi-btn bi-volver" type="button" data-asp-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Volver a todos los aspirantes</button></div>
+    </div>
+    <div id="asp-lista">
+    <p class="bi-muted">Perfiles en orden alfabético por partido. Patrimonio = valor de adquisición declarado de los bienes del declarante en su declaración pública más reciente; no es valor de mercado ni patrimonio neto. Cada dato enlaza a su documento.</p>
+    <h2 id="asp-mapa-titulo">Mapa de aspirantes por partido</h2>
+    <div class="bi-card" id="asp-mapa">
+      <div class="bi-chart" data-draw="asp_tree"></div>
+      <p class="bi-muted">Estatus al 25 nov 2026. «Designada» = nombramiento formal del partido; «perfilado» = señalado por su dirigencia o por reportes sin oficializar; «fuera» = no se registró o no fue designado. Toca un perfil para ver su trayectoria.</p>
+    </div>
+    <h2 id="asp-fichas-titulo">Patrimonio y datos por aclarar</h2>
+    <div class="bi-asp" data-draw="asp_cards"></div>
+    <h2 id="asp-comparar-titulo">Comparar dos perfiles</h2>
+    <div class="bi-row">
+      <select class="dash-select" aria-label="Primer perfil" data-draw="cmp_a"></select>
+      <span class="bi-muted">frente a</span>
+      <select class="dash-select" aria-label="Segundo perfil" data-draw="cmp_b"></select>
+    </div>
+    <div class="bi-card bi-tablewrap" id="asp-comparar">
+      <table class="bi-cmp">
+        <thead><tr><th>Dato</th><th data-draw="cmp_h_a">—</th><th data-draw="cmp_h_b">—</th></tr></thead>
+        <tbody data-draw="cmp_tabla"></tbody>
+      </table>
+      <p class="bi-muted">Los mismos datos para ambos perfiles, tomados de sus declaraciones públicas y de las tablas de trayectoria y controversias de esta pestaña. Un conteo mayor de etapas o controversias refleja lo que se ha documentado, no un juicio.</p>
+    </div>
+    <h2 id="asp-militancias-titulo">Militancias anteriores</h2>
+    <p class="bi-muted">Partidos por los que cada perfil compitió o militó antes del actual, según su trayectoria documentada. Cambiar de partido es legal; el dato sirve para conocer el recorrido de cada quien.</p>
+    <div class="red-puentes" id="asp-militancias" data-draw="militancias"></div>
+    <div class="bi-row" style="margin-top:var(--cds-gap-lg)">
+      <label class="bi-muted" for="sel-asp">Trayectoria y controversias de</label>
+      <select class="dash-select" id="sel-asp" aria-label="Aspirante" data-draw="sel_asp"></select>
+    </div>
+    <div class="bi-two">
+      <div class="bi-card bi-tablewrap" id="asp-trayectoria">
+        <h3>Trayectoria</h3>
+        <table>
+          <thead><tr><th>Periodo</th><th>Cargo</th><th>Vía</th><th>Declaración</th><th>Fuente</th></tr></thead>
+          <tbody data-draw="tb_tray"></tbody>
+        </table>
+      </div>
+      <div class="bi-card bi-tablewrap" id="asp-controversias">
+        <h3>Controversias y procedimientos</h3>
+        <table>
+          <thead><tr><th>Fecha</th><th>Hecho</th><th>Estado</th><th>Nivel</th><th>Fuente</th></tr></thead>
+          <tbody data-draw="tb_contro"></tbody>
+        </table>
+        <p class="bi-muted">Nivel A: fuente oficial primaria. B: medio con documento o declaración directa. C: reporte sin documento. Sin sentencia firme no hay culpable.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- PROPUESTAS -->
+  <section id="propuestas" data-panel="propuestas" hidden>
+    <div class="bi-note" id="prop-resumen" data-draw="prop_resumen">—</div>
+    <div class="bi-card bi-tablewrap" id="prop-mapa" style="margin-top:var(--cds-gap-md)">
+      <h3>¿Quién ha propuesto qué?</h3>
+      <table class="prop-tabla">
+        <thead><tr><th>Aspirante</th><th title="Seguridad y justicia"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Seguridad</th><th><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg>Agua</th><th><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>Salud</th><th title="Economía y empleo"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.5 9.5c-.4-.9-1.4-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1.1 0-2.1-.6-2.5-1.5M12 6.5v11"/></svg>Economía</th><th title="Educación y ciencia"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>Educación</th><th title="Social y cuidados"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c1-3 3.5-5 6-5s5 2 6 5"/><path d="M16 11a3 3 0 1 0 0-6M21 20c-.5-2-2-3.5-4-4.3"/></svg>Social</th><th><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 21v-4M16 21v-4"/></svg>Movilidad</th><th title="Medio ambiente"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19l8-8"/></svg>Ambiente</th><th title="Gobierno y política"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>Gobierno</th><th>Total</th></tr></thead>
+        <tbody data-draw="prop_matriz"></tbody>
+      </table>
+      <p class="bi-muted">Número de propuestas registradas por aspirante y tema. Toca un número para leerlas o un nombre para ver solo las de esa persona. Un punto significa que no hay propuesta pública registrada, no que la persona no tenga postura.</p>
+    </div>
+    <h2 id="prop-detalle">Compara por tema</h2>
+    <div class="bi-row" id="prop-temas">
+      <span class="bi-muted">Tema</span>
+      <button class="bi-del" type="button" data-ptema="" aria-pressed="true">Todos</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Seguridad y justicia" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Seguridad y justicia</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Agua" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg>Agua</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Salud" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>Salud</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Economía y empleo" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.5 9.5c-.4-.9-1.4-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1.1 0-2.1-.6-2.5-1.5M12 6.5v11"/></svg>Economía y empleo</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Educación y ciencia" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>Educación y ciencia</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Social y cuidados" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c1-3 3.5-5 6-5s5 2 6 5"/><path d="M16 11a3 3 0 1 0 0-6M21 20c-.5-2-2-3.5-4-4.3"/></svg>Social y cuidados</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Movilidad" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 21v-4M16 21v-4"/></svg>Movilidad</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Medio ambiente" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19l8-8"/></svg>Medio ambiente</button>
+      <button class="bi-del prop-btn" type="button" data-ptema="Gobierno y política" aria-pressed="false"><svg class="prop-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>Gobierno y política</button>
+    </div>
+    <div class="bi-row" id="prop-filtros">
+      <label class="bi-muted" for="sel-prop-asp">Aspirante</label>
+      <select class="dash-select" id="sel-prop-asp" aria-label="Aspirante">
+        <option value="">Todos</option><option value="Ruvalcaba">Nora Ruvalcaba</option><option value="Martín del Campo">Toño Martín del Campo</option><option value="Montañez">Leo Montañez</option><option value="Muñoz">Anayeli Muñoz</option><option value="Lorena Martínez">Lorena Martínez</option><option value="Ambriz">Humberto Ambriz</option><option value="Olivares">Leticia Olivares</option><option value="Macías">Kendor Macías</option>
+      </select>
+      <span class="bi-muted">Origen</span>
+      <button class="bi-del" type="button" data-ptipo="Rumbo a 2027" aria-pressed="true">Rumbo a 2027</button>
+      <button class="bi-del" type="button" data-ptipo="Trabajo legislativo" aria-pressed="true">Trabajo legislativo</button>
+      <button class="bi-del" type="button" data-ptipo="Campaña anterior" aria-pressed="true">Campaña anterior</button>
+      <button class="bi-del" type="button" data-prop-reset>Quitar filtros</button>
+    </div>
+    <div id="prop-lista" data-draw="prop_lista"></div>
+    <p class="bi-muted" style="margin-top:var(--cds-gap-lg)">Cada propuesta se resume con palabras del tablero y enlaza a la nota o documento donde se publicó. «Rumbo a 2027» es lo dicho como aspirante en este proceso; «Trabajo legislativo», iniciativas y posturas en su cargo; «Campaña anterior», promesas de elecciones pasadas, que pueden no seguir vigentes. Las plataformas formales llegarán con las campañas, que empiezan el 4 de abril de 2027.</p>
+  </section>
+
+  <!-- ENCUESTAS -->
+  <section id="encuestas" data-panel="encuestas" hidden>
+    <div class="bi-note" id="encuestas-cautela">Las encuestas describen un momento, no pronostican. Muchas son telefónicas automatizadas con márgenes de ±3 a ±5 puntos: una diferencia menor a unos 10 puntos entre dos punteros no permite afirmar quién va adelante. Cada barra enlaza a la publicación original.</div>
+    <div class="bi-card ac-card" id="enc-acenta" style="margin-top:var(--cds-gap-md)">
+      <h3>La encuesta de Bi Noticias: Acenta · Radiogrupo</h3>
+      <div data-draw="enc_acenta"></div>
+    </div>
+    <h2 id="enc-analisis">Análisis: el promedio de todas las encuestas</h2>
+    <div class="bi-card bi-hoy" id="enc-lider"><div data-draw="hoy_lider">—</div></div>
+    <div class="bi-two" style="margin-top:var(--cds-gap-md)">
+      <div class="bi-card" id="enc-grafica">
+        <h3>PAN y Morena en cada encuesta estatal</h3>
+        <div class="bi-chart" data-draw="ch_agg"></div>
+        <p class="bi-muted">Cada punto es una encuesta (promedio de sus escenarios). Las líneas punteadas son el promedio ponderado: pesan más las encuestas recientes (vida media de 30 días) y las de muestra grande.</p>
+      </div>
+      <div class="bi-card" id="enc-candidatos">
+        <h3>Aspirantes con nombre en los careos</h3>
+        <div class="bi-chart" data-draw="cand_bars"></div>
+        <p class="bi-muted">Promedio de cada aspirante en los escenarios estatales donde aparece. No compara contra el mismo rival en todos los casos.</p>
+      </div>
+    </div>
+    <div class="bi-card bi-tablewrap" id="enc-tabla" style="margin-top:var(--cds-gap-md)">
+      <h3>Encuestas que entran al promedio</h3>
+      <table>
+        <thead><tr><th>Casa</th><th>Fecha</th><th>Muestra</th><th>PAN</th><th>Morena</th><th>Ventaja</th><th>Peso</th><th>Fuente</th></tr></thead>
+        <tbody data-draw="tb_polls"></tbody>
+      </table>
+      <p class="bi-muted">Quedan fuera las internas de partido y los sondeos que solo cubren la capital (se muestran abajo). Las encuestas electrónicas o de redes no son probabilísticas; las telefónicas automatizadas tienen baja tasa de respuesta. Por eso conviene leer el promedio, no una sola encuesta.</p>
+    </div>
+    <div class="bi-card" id="enc-peso" style="margin-top:var(--cds-gap-md)">
+      <h3>¿Qué es el «peso» de cada encuesta?</h3>
+      <p>No todas las encuestas cuentan igual en el promedio. Cada una recibe un peso según dos cosas:</p>
+      <div class="bi-explica">
+        <div><b>Antigüedad</b>Su peso baja a la mitad cada 30 días: la opinión cambia y una encuesta vieja describe otro momento.</div>
+        <div><b>Tamaño de muestra</b>Más entrevistas, menos error. El peso crece con la raíz cuadrada de la muestra; la base son 400 entrevistas, y si no se publica la muestra se usan 400.</div>
+        <div><b>Ejemplo</b>Encuesta de hoy con 400 entrevistas: 100. La misma con 30 días: 50. De hoy con 1,000 entrevistas: 158.</div>
+      </div>
+      <p class="bi-muted">Peso = 100 × 0.5^(días ÷ 30) × √(muestra ÷ 400). El promedio multiplica cada resultado por su peso y divide entre la suma de pesos. No corrige sesgos del método (telefónico o en línea); por eso también se muestra el rango entre encuestas.</p>
+    </div>
+    <h2 id="enc-municipios">¿Quién iría adelante en cada municipio?</h2>
+    <div class="bi-note" id="enc-mun-aviso"><b>Esto es una estimación, no una encuesta.</b> No hay encuestas públicas por municipio. Se toma el reparto PAN–Morena de la gubernatura 2022 en cada municipio y se le aplica el mismo cambio que muestran las encuestas estatales respecto a 2022. Supone que todos los municipios se mueven igual, lo que rara vez ocurre. No aplica a las elecciones de ayuntamiento, que dependen de cada candidatura local.</div>
+    <div class="bi-two" style="margin-top:var(--cds-gap-md)">
+      <div class="bi-card" id="enc-mapa">
+        <h3>Gubernatura: ventaja estimada por municipio</h3>
+        <div class="bi-chart bi-map" data-draw="mapa_est"></div>
+        <p class="bi-muted">El número es la ventaja estimada en puntos (+ PAN, − Morena). Pasa el cursor sobre un municipio para ver quién iría adelante; un color más tenue indica un municipio más competido.</p>
+      </div>
+      <div class="bi-card bi-tablewrap" id="enc-mun-tabla">
+        <table>
+          <thead><tr><th>Municipio</th><th>Adelante</th><th>Ventaja</th><th>Lectura</th><th>PAN 2022*</th><th>PAN hoy*</th></tr></thead>
+          <tbody data-draw="tb_est"></tbody>
+        </table>
+        <p class="bi-muted">* Porcentaje del PAN sobre el voto sumado de PAN y Morena.</p>
+      </div>
+    </div>
+    <h2 id="enc-todas">Todas las encuestas registradas</h2>
+    <div class="bi-polls" style="margin-top:var(--cds-gap-md)" data-draw="polls"></div>
+  </section>
+
+  <!-- NOTICIAS -->
+  <section id="envivo" data-panel="envivo" hidden>
+    <p class="bi-muted">Noticias del proceso con su medio y enlace a la nota original. Toca el nombre de un aspirante para abrir su ficha.</p>
+    <div class="bi-row">
+      <label class="bi-muted" for="sel-news">Mostrar</label>
+      <select class="dash-select" id="sel-news" aria-label="Filtrar noticias" data-draw="sel_news"></select>
+    </div>
+    <div class="nw-feed" data-draw="feed"></div>
+  </section>
+
+  <!-- OPINIÓN -->
+  <section id="opinion" data-panel="opinion" hidden>
+    <p class="bi-muted">Columnas, análisis y entrevistas a especialistas sobre el proceso electoral. Cada texto lleva un resumen del tablero y el enlace al original; las opiniones son de sus autores. Primero las de Bi Noticias. Registrados: <b data-draw="op_n">—</b>.</p>
+    <div class="bi-row" id="op-tipos">
+      <span class="bi-muted">Mostrar</span>
+      <button class="bi-del" type="button" data-optipo="" aria-pressed="true">Todo</button>
+      <button class="bi-del" type="button" data-optipo="Columna" aria-pressed="false">Columnas</button>
+      <button class="bi-del" type="button" data-optipo="Análisis" aria-pressed="false">Análisis</button>
+      <button class="bi-del" type="button" data-optipo="Entrevista a especialista" aria-pressed="false">Entrevistas a especialistas</button>
+    </div>
+    <div class="op-grid" data-draw="op_lista"></div>
+  </section>
+
+  <!-- TRANSPARENCIA -->
+  <section id="transparencia" data-panel="transparencia" hidden>
+    <p class="bi-muted">Solicitudes de acceso a la información presentadas por la Plataforma Nacional de Transparencia para cerrar huecos sobre el patrimonio y las concesiones de los aspirantes. El folio se puede consultar en la plataforma.</p>
+    <div class="bi-grid" id="tr-kpis" style="margin-bottom:var(--cds-gap-md)">
+      <div class="bi-card bi-kpi"><div class="lab">Solicitudes presentadas</div><div class="num" data-draw="tr_total">—</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">Con respuesta</div><div class="num" data-draw="tr_resp">—</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">En proceso</div><div class="num" data-draw="tr_pend">—</div></div>
+      <div class="bi-card bi-kpi"><div class="lab">Plazo vencido sin respuesta</div><div class="num" data-draw="tr_venc">—</div></div>
+    </div>
+    <div class="bi-card bi-tablewrap" id="tabla-solicitudes">
+      <table>
+        <thead><tr><th>Folio</th><th>Institución</th><th>Qué se pidió</th><th>Presentada</th><th>Respuesta a más tardar</th><th>Estado</th><th>Lo que respondieron</th></tr></thead>
+        <tbody data-draw="tb_sol"></tbody>
+      </table>
+    </div>
+    <p class="bi-muted" id="tr-lector" hidden>Las respuestas y acuses los sube el equipo editorial; cada documento se abre desde la tabla.</p>
+  </section>
+
+  <!-- METODOLOGÍA -->
+  <section id="metodologia" data-panel="metodologia" hidden>
+    <div class="bi-two">
+      <div class="bi-card" id="met-principios">
+        <h3>Principios</h3>
+        <ul>
+          <li><b>Todo dato con su origen.</b> Cada fila enlaza al archivo oficial del que sale; los datos completos están en la carpeta <a href="data/">data</a> de este sitio.</li>
+          <li><b>Datos oficiales primero.</b> Resultados: cómputos del Instituto Estatal Electoral (IEE) casilla por casilla. Patrimonio: versiones públicas del Senado, la Cámara de Diputados y la Plataforma Digital Nacional.</li>
+          <li><b>Mismo formato para todos.</b> «Por aclarar» señala datos de las declaraciones que no cuadran: Bi Noticias se los pregunta al aspirante, que puede responder. No son acusaciones.</li>
+          <li><b>Colores por bloque, no por simpatía.</b> El mapa usa los colores convencionales de cada fuerza para que se lea de un vistazo.</li>
+        </ul>
+      </div>
+      <div class="bi-card" id="met-calculo">
+        <h3>Cómo se calcularon los resultados</h3>
+        <ul>
+          <li>Se sumaron las casillas de cada archivo del IEE. Ayuntamientos: un archivo por municipio. Gubernatura y diputaciones: un archivo por distrito local.</li>
+          <li>La gubernatura se reparte por municipio con el número de sección de cada casilla, usando las secciones de los cómputos municipales de 2021 y 2024.</li>
+          <li>Las coaliciones suman los votos de sus partidos y de sus combinaciones marcadas en la boleta.</li>
+          <li>El porcentaje se calcula sobre la votación total, incluidos nulos y candidaturas no registradas.</li>
+        </ul>
+      </div>
+      <div class="bi-card" id="met-avisos">
+        <h3>Avisos sobre los datos</h3>
+        <ul>
+          <li><b>2022:</b> los 18 cómputos distritales del IEE suman 255,382 votos para Va por Aguascalientes y 160,167 para Morena. Otras fuentes citan 249,464 y 155,531; esa diferencia aún no se ha conciliado con el cómputo estatal y el dictamen del Tribunal Electoral local.</li>
+          <li><b>2016:</b> el archivo del IEE trae 186 celdas vacías, contadas como cero; en Jesús María la suma de candidaturas no coincide con la votación total. 13 secciones de 2016 ya no existen y se agrupan aparte.</li>
+          <li><b>2024:</b> en la página del IEE, el enlace de Tepezalá apunta a la carpeta de 2021-2022 y el del Distrito V a la de ayuntamientos; se usaron esos archivos tal como están publicados.</li>
+          <li><b>Participación:</b> los archivos de cómputo no traen lista nominal, así que aún no se calcula la participación.</li>
+        </ul>
+      </div>
+      <div class="bi-card" id="met-siguiente">
+        <h3>Siguiente etapa</h3>
+        <ul>
+          <li>Mapa por sección y por distrito local: los resultados casilla por casilla ya existen, pero falta la cartografía electoral del INE en un formato abierto descargable; se solicitará a la Junta Local del INE o por la PNT.</li>
+          <li>Lista nominal por municipio y sección (INE) para medir participación.</li>
+          <li>Conexión al PREP y cómputos del proceso 2026-2027 para la jornada del domingo 6 de junio de 2027.</li>
+          <li>Seguimiento de promesas, gasto de campaña (INE) y debates.</li>
+        </ul>
+      </div>
+    </div>
+    <h2>Fuentes oficiales</h2>
+    <ul class="bi-muted" id="met-fuentes">
+      <li><a href="https://www.ieeags.mx/resultados-electorales/2023-2024/">IEE Aguascalientes · resultados 2023-2024 (ayuntamientos y diputaciones)</a></li>
+      <li><a href="https://www.ieeags.mx/resultados-electorales/">IEE Aguascalientes · resultados 2021-2022 (gubernatura)</a></li>
+      <li><a href="https://www.ieeags.mx/resultados-electorales/2020-2021/">IEE Aguascalientes · resultados 2020-2021 (ayuntamientos)</a></li>
+      <li><a href="https://www.ieeags.mx/resultados-electorales/2015-2016/">IEE Aguascalientes · resultados 2015-2016 (gubernatura)</a></li>
+      <li><a href="https://transparencia.senado.gob.mx/">Senado · versiones públicas de declaraciones (fracción XII)</a></li>
+      <li><a href="https://www.ieeags.mx/boletines/505/avala-iee-agenda-del-proceso-electoral-concurrente-2026-2027-en-aguascalientes/">IEE Aguascalientes · agenda del proceso 2026-2027 (boletín 505)</a></li>
+      <li><a href="https://ine.mx/voto-y-elecciones/elecciones-2027/aguascalientes-2027/">INE · Aguascalientes 2026-2027 (cargos y plazos)</a></li>
+      <li><a href="https://github.com/PhantomInsights/mexico-geojson">INEGI Marco Geoestadístico 2022 vía PhantomInsights/mexico-geojson (límites municipales)</a></li>
+      <li><a href="https://www.plataformadigitalnacional.org/declaraciones">Plataforma Digital Nacional · declaraciones</a></li>
+      <li><a href="https://consultapublicamx.plataformadetransparencia.org.mx/buscar">Plataforma Nacional de Transparencia · consulta pública (SIPOT)</a></li>
+    </ul>
+  </section>
+
+  <p class="bi-foot">Inteligencia Electoral Bi Noticias · elaborada con datos públicos. Nivel de verificación: cifras oficiales del IEE, Senado, Cámara y PDN; encuestas según su publicación original.</p>
+  <p class="aviso-estatico">Versión pública estática. Los datos se actualizan cuando la redacción publica una nueva exportación.</p>
+</div>
+</main>
+<script src="vendor/d3.min.js"></script>
+<script src="js/assets-map.js"></script>
+<script src="js/dash-shim.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/vistas.js"></script>
+<script src="js/proceso.js"></script>
+<script src="js/analisis.js"></script>
+<script src="js/transparencia.js"></script>
+<script src="js/red.js"></script>
+<script src="js/ciudadano.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/propuestas.js"></script>
+<script src="js/opinion.js"></script>
+</body>
+</html>
